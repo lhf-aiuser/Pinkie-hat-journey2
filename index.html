@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinkie之尋帽旅程</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Pinkie之尋帽旅程</h1>
+<div id="stats"></div>
+<canvas id="c" width="528" height="528"></canvas>
+<div id="msg">用方向鍵或 WASD 行動</div>
+<div id="pad">
+  <button data-k="up">⬆️</button><br>
+  <button data-k="left">⬅️</button>
+  <button data-k="down">⬇️</button>
+  <button data-k="right">➡️</button>
+</div>
+<div id="dlg" hidden>
+  <div id="dbox">
+    <div id="dport"><img id="pimg" src="assets/pinkie.png" alt="Pinkie"><div id="pfb">👧</div></div>
+    <canvas id="mcv" width="140" height="140"></canvas>
+    <div id="dname"></div>
+    <div id="dline"></div>
+    <div id="dnext"></div>
+  </div>
+</div>
+<script src="levels.js"></script>
+<script src="floors/floor01/floor01.js"></script>
+<script src="floors/floor02/floor02.js"></script>
+<script src="floors/floor03/floor03.js"></script>
+<script src="floors/floor04/floor04.js"></script>
+<script src="floors/floor05/floor05.js"></script>
+<script src="floors/floor06/floor06.js"></script>
+<script src="floors/floor07/floor07.js"></script>
+<script src="floors/floor08/floor08.js"></script>
+<script src="floors/floor09/floor09.js"></script>
+<script src="floors/floor10/floor10.js"></script>
+<script src="story.js"></script>
+<script src="dialog.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
